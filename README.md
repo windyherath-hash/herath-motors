@@ -1,69 +1,99 @@
 # 🚗 Herath Motors
 
-A modern React-based website for **Herath Motors**, a motor spare parts and engine oil service business.
+![React](https://img.shields.io/badge/React-19-blue?logo=react)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript)
+![CSS3](https://img.shields.io/badge/CSS3-Styling-blue?logo=css3)
+![Netlify](https://img.shields.io/badge/Deployed-Netlify-green?logo=netlify)
 
-## 🌟 Project Overview
-
-Herath Motors website is built with React to showcase:
-
-- 🛢️ Engine oils
-- 🔧 Filters and spare parts
-- 🚘 Automotive products
-- 📱 Responsive user interface
-
-The goal of this project is to create a clean, fast and user-friendly web experience for customers.
+🌐 **Live Website:**  
+https://herath-motors.netlify.app/
 
 ---
 
-## 🛠️ Technologies Used
+## 📖 Project Overview
 
-| Technology | Purpose |
-|------------|---------|
-| React | Frontend library |
-| JavaScript | Programming language |
-| CSS3 | Styling and responsive design |
-| Vite / React Scripts | Development environment |
-| Git & GitHub | Version control |
+Herath Motors is a modern React-based website developed for an automotive spare parts and engine oil business.
 
----
+This project showcases automotive products with a clean, responsive and user-friendly interface.
 
-## 📂 Project Structure
-src
-│
-├── assets
-│ └── images
-│
-├── components
-│ ├── Navbar.jsx
-│ ├── Hero.jsx
-│ ├── Products.jsx
-│ ├── ProductCard.jsx
-│ ├── ProductModal.jsx
-│ ├── About.jsx
-│ ├── Contact.jsx
-│ └── Footer.jsx
-│
-├── Data
-│ └── Arrproducts.jsx
-│
-└── styles
-├── navbar.css
-├── hero.css
-├── products.css
-└── productCard.css
-
+The main goal is to create a professional online presence for Herath Motors customers.
 
 ---
 
 ## ✨ Features
 
-✅ Responsive design  
+✅ Responsive website design  
+✅ React component-based structure  
 ✅ Product listing system  
 ✅ Product card components  
 ✅ Product image display  
 ✅ Product modal view  
-✅ Reusable React components  
-✅ Organized CSS structure  
+✅ Organized CSS files  
+✅ Mobile-friendly layout  
 
 ---
+
+## 🛠️ Technologies Used
+
+| Technology | Usage |
+|---|---|
+| React | Frontend development |
+| JavaScript | Application logic |
+| CSS3 | Styling and responsive design |
+| Git | Version control |
+| GitHub | Code hosting |
+| Netlify | Website deployment |
+
+---
+
+## 📂 Project Structure
+
+
+herath-motors
+│
+├── public
+│
+├── src
+│ │
+│ ├── assets
+│ │ └── images
+│ │
+│ ├── components
+│ │ ├── Navbar.jsx
+│ │ ├── Hero.jsx
+│ │ ├── Products.jsx
+│ │ ├── ProductCard.jsx
+│ │ ├── ProductModal.jsx
+│ │ ├── About.jsx
+│ │ ├── Contact.jsx
+│ │ └── Footer.jsx
+│ │
+│ ├── Data
+│ │ └── Arrproducts.jsx
+│ │
+│ └── styles
+│ ├── navbar.css
+│ ├── hero.css
+│ ├── products.css
+│ ├── productCard.css
+│ └── productModal.css
+│
+├── package.json
+└── README.md
+
+
+---
+
+## 📸 Screenshot
+
+![Herath Motors Website](./screenshot.png)
+
+---
+
+## 🚀 Installation & Running Locally
+
+Clone this repository:
+
+```bash
+git clone https://github.com/windyherath-hash/herath-motors.git
 
