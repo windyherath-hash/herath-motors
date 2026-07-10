@@ -1,0 +1,90 @@
+/* variables.css */
+
+:root{
+
+    /* =================
+       Colors
+    ================= */
+
+    --primary-color:#ffcc00;
+    --secondary-color:#222;
+
+    --dark-color:#000;
+    --light-color:#fff;
+
+    --text-dark:#111;
+    --text-light:#fff;
+
+    --background-light:#f8f8f8;
+
+
+
+    /* =================
+       Shadows
+    ================= */
+
+    --shadow-sm:
+    0 5px 15px rgba(0,0,0,.10);
+
+    --shadow-md:
+    0 10px 25px rgba(0,0,0,.15);
+
+    --shadow-lg:
+    0 20px 40px rgba(0,0,0,.20);
+
+    --nav-shadow:
+    0 10px 20px rgba(0,0,0,.20);
+
+
+
+    /* =================
+       Border Radius
+    ================= */
+
+    --radius-sm:8px;
+
+    --radius-md:12px;
+
+    --radius-lg:20px;
+
+
+
+    /* =================
+       Layout
+    ================= */
+
+    --container-width:1200px;
+
+    --section-padding:80px;
+
+    --header-height:100px;
+
+
+
+    /* =================
+       Typography
+    ================= */
+
+    --font-main:"Poppins", sans-serif;
+
+    --heading-xl:48px;
+
+    --heading-lg:36px;
+
+    --heading-md:28px;
+
+    --text-size:16px;
+
+
+
+    /* =================
+       Transition
+    ================= */
+
+    --transition-fast:.2s ease;
+
+    --transition:.3s ease;
+
+    --transition-slow:.5s ease;
+
+}

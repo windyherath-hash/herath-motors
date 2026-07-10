@@ -1,0 +1,349 @@
+/* navbar.css */
+
+
+/* =================
+   Global Reset
+================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+
+    margin:0;
+    padding:0;
+
+}
+
+
+/* =================
+   Navbar
+================= */
+
+.navbar {
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    height:var(--header-height);
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+
+    padding:0 40px;
+
+
+    background:
+    rgba(0,0,0,0.85);
+
+
+    backdrop-filter:blur(15px);
+
+
+    box-shadow:var(--nav-shadow);
+
+
+    z-index:1000;
+
+}
+
+
+
+/* =================
+   Logo
+================= */
+
+
+.logo-section{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:25px;
+
+}
+
+
+
+.logo img{
+
+    width:120px;
+
+    height:120px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:
+    2px solid var(--primary-color);
+
+}
+
+
+
+.logo-section h2{
+
+    color:var(--primary-color);
+
+    margin:0;
+
+    font-size:30px;
+
+}
+
+
+
+.logo-section p{
+
+    margin-top:4px;
+
+    color:#d4d4d4;
+
+    font-size:14px;
+
+}
+
+
+
+/* =================
+   Navigation Links
+================= */
+
+
+.navlinks{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:40px;
+
+}
+
+
+
+.navlinks li{
+
+    list-style:none;
+
+}
+
+
+
+.navlinks a{
+
+    color:var(--text-light);
+
+    text-decoration:none;
+
+    font-size:17px;
+
+    font-weight:500;
+
+
+    position:relative;
+
+
+    transition:
+    color var(--transition);
+
+}
+
+
+
+
+/* underline animation */
+
+
+.navlinks a::after{
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    left:0;
+
+    bottom:-6px;
+
+
+    width:0;
+
+    height:2px;
+
+
+    background:
+    var(--primary-color);
+
+
+    transition:
+    width var(--transition);
+
+}
+
+
+
+.navlinks a:hover{
+
+    color:
+    var(--primary-color);
+
+}
+
+
+
+.navlinks a:hover::after{
+
+    width:100%;
+
+}
+
+
+
+/* =================
+   Cart
+================= */
+
+
+.cart{
+
+    position:relative;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    color:red;
+
+}
+
+
+
+/* =================
+   Hamburger
+================= */
+
+
+.hamburger{
+
+    display:none;
+
+    font-size:30px;
+
+    color:var(--light-color);
+
+    cursor:pointer;
+
+}
+
+
+
+/* =================
+   Mobile
+================= */
+
+
+@media(max-width:768px){
+
+
+    .hamburger{
+
+        display:block;
+
+    }
+
+
+
+    .navlinks{
+
+
+        position:absolute;
+
+
+        top:var(--header-height);
+
+
+        right:0;
+
+
+        background:var(--dark-color);
+
+
+        width:200px;
+
+
+        flex-direction:column;
+
+
+        gap:20px;
+
+
+        padding:20px;
+
+
+
+        max-height:0;
+
+        overflow:hidden;
+
+
+        opacity:0;
+
+
+        transform:
+        translateY(-10px);
+
+
+
+        transition:
+
+        max-height var(--transition),
+
+        opacity var(--transition),
+
+        transform var(--transition);
+
+    }
+
+
+
+    .navlinks.active{
+
+
+        max-height:300px;
+
+
+        opacity:1;
+
+
+        transform:
+        translateY(0);
+
+    }
+
+}

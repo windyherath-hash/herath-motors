@@ -1,0 +1,204 @@
+/* about.css */
+
+.about{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    gap:80px;
+
+    padding:100px 10%;
+
+    background:var(--secondary-color);
+}
+
+
+/* IMAGE SECTION */
+
+.about-image{
+    flex:1;
+
+    display:flex;
+    justify-content:center;
+}
+
+
+.about-image img{
+
+    width:100%;
+
+    max-width:380px;
+
+    border-radius:var(--radius-lg);
+
+    border:
+    3px solid var(--primary-color);
+
+    transition:
+    transform var(--transition-slow),
+    box-shadow var(--transition-slow);
+
+}
+
+
+.about-image img:hover{
+
+    transform:
+    scale(1.05);
+
+    box-shadow:
+    var(--shadow-lg);
+
+}
+
+
+
+/* CONTENT SECTION */
+
+.about-content{
+    flex:1;
+}
+
+
+.about-content h2{
+
+    font-size:
+    var(--heading-xl);
+
+    color:
+    var(--text-light);
+
+    margin-bottom:15px;
+
+}
+
+
+.about-content p{
+
+    color:#bdbdbd;
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+    max-width:500px;
+
+}
+
+
+
+/* FEATURES LIST */
+
+.features{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0;
+
+}
+
+
+.feature-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+
+    padding:12px 15px;
+
+    margin-bottom:10px;
+
+
+    background:
+    rgba(255,255,255,.05);
+
+
+    border-radius:
+    var(--radius-sm);
+
+
+    transition:
+    transform var(--transition),
+    background var(--transition),
+    color var(--transition);
+
+
+    color:#4a4343;
+
+    width:100%;
+
+    max-width:480px;
+
+}
+
+
+
+.feature-item:hover{
+
+    transform:
+    translateX(6px);
+
+
+    background:
+    rgba(255,255,255,.1);
+
+
+    color:
+    var(--text-light);
+
+}
+
+
+
+.check{
+
+    color:#22c55e;
+
+}
+
+
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+
+    .about{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        gap:40px;
+
+        padding:60px 20px;
+
+    }
+
+
+    .about-image img{
+
+        max-width:280px;
+
+    }
+
+
+    .about-content p{
+
+        max-width:100%;
+
+    }
+
+
+    .feature-item{
+
+        max-width:100%;
+
+    }
+
+}

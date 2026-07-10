@@ -1,0 +1,358 @@
+/* =========================
+   Products Section
+========================= */
+
+
+.products{
+
+    padding:var(--section-padding) 60px;
+
+    text-align:center;
+
+}
+
+
+.products h2{
+
+    font-size:var(--heading-md);
+
+    margin-bottom:40px;
+
+}
+
+
+
+/* =========================
+   Search Box
+========================= */
+
+
+.products input{
+
+    width:100%;
+
+    max-width:400px;
+
+    padding:14px 20px;
+
+    border:1px solid #ddd;
+
+    border-radius:var(--radius-md);
+
+    font-size:16px;
+
+    outline:none;
+
+    transition:var(--transition);
+
+}
+
+
+.products input:focus{
+
+    border-color:var(--primary-color);
+
+    box-shadow:var(--shadow-sm);
+
+}
+
+
+
+/* =========================
+   Category Buttons
+========================= */
+
+
+.category-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+    margin:30px 0;
+
+}
+
+
+
+.category-buttons button{
+
+
+    padding:10px 25px;
+
+    border:none;
+
+    border-radius:var(--radius-sm);
+
+    background:var(--secondary-color);
+
+    color:var(--light-color);
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:var(--transition);
+
+}
+
+
+
+.category-buttons button:hover{
+
+    background:var(--primary-color);
+
+    color:var(--dark-color);
+
+    transform:translateY(-3px);
+
+}
+
+
+
+/* Active Category Button */
+
+.category-buttons button.active{
+
+    background:var(--primary-color);
+
+    color:var(--dark-color);
+
+}
+
+
+
+
+
+/* =========================
+   Product Grid
+========================= */
+
+
+.product-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+
+
+
+
+/* =========================
+   Product Card
+========================= */
+
+
+.product-card{
+
+    background:var(--light-color);
+
+    padding:20px;
+
+    border-radius:var(--radius-md);
+
+    box-shadow:var(--shadow-sm);
+
+    transition:var(--transition);
+
+}
+
+
+
+.product-card:hover{
+
+
+    transform:
+    translateY(-8px) scale(1.03);
+
+
+    box-shadow:
+    var(--shadow-md);
+
+
+}
+
+
+
+
+
+/* =========================
+   Product Image
+========================= */
+
+
+.product-card img{
+
+
+    width:100%;
+
+    height:180px;
+
+    object-fit:contain;
+
+    border-radius:var(--radius-sm);
+
+
+}
+
+
+
+
+
+/* =========================
+   Product Button
+========================= */
+
+
+.product-card button{
+
+
+    margin-top:10px;
+
+    padding:10px 20px;
+
+    border:none;
+
+    border-radius:var(--radius-sm);
+
+    background:var(--primary-color);
+
+    color:var(--dark-color);
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    transition:var(--transition);
+
+
+}
+
+
+
+.product-card button:hover{
+
+
+    transform:translateY(-3px);
+
+
+    box-shadow:var(--shadow-sm);
+
+
+}
+
+
+
+
+
+/* =========================
+   Mobile Responsive
+========================= */
+
+
+@media(max-width:768px){
+
+
+    .products{
+
+        padding:60px 20px;
+
+    }
+
+
+
+    .products h2{
+
+        font-size:26px;
+
+    }
+
+
+
+    .products input{
+
+
+        max-width:100%;
+
+
+    }
+
+
+
+    .category-buttons{
+
+
+        gap:10px;
+
+
+    }
+
+
+
+    .category-buttons button{
+
+
+        width:100%;
+
+        max-width:200px;
+
+
+    }
+
+
+
+    .product-grid{
+
+
+        grid-template-columns:
+
+        repeat(auto-fit,minmax(220px,1fr));
+
+
+        gap:20px;
+
+
+    }
+
+
+}
+/* =========================
+   No Products
+========================= */
+
+.no-products{
+
+    margin:60px 0;
+
+}
+
+.no-products h3{
+
+    color:var(--secondary-color);
+
+    font-size:28px;
+
+    margin-bottom:10px;
+
+}
+
+
+.no-products p{
+
+    color:#777;
+
+    font-size:16px;
+
+}
