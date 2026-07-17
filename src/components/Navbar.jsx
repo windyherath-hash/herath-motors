@@ -7,7 +7,7 @@ function Navbar({cartCount}) {
   return (
 
     <header> 
-<nav className="navbar">
+<nav className="navbar" id="home">
    
 
       
@@ -23,10 +23,10 @@ function Navbar({cartCount}) {
           ☰
         </div>
     <ul className={`navlinks ${menuOpen ? "active" : ""}`}>
-        <li><a href="#">Home</a></li>
-    <li><a href="#">About</a></li>
-    <li><a href="#">Products</a></li>
-    <li><a href="#">Contact</a></li>
+        <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#contact">Contact</a></li>
     <li><div className="cart">
         <p className="logo">My Shop</p>
         
