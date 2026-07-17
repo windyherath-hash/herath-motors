@@ -84,6 +84,7 @@
 }
 .cta-btn{
      width:100%;
+     max-width: 480px;
     padding:14px;
 
     border:none;
